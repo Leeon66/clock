@@ -1,0 +1,27 @@
+/* Reset margins and center everything on the screen */
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #1a1a1a;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+.clock-container {
+    background-color: #2d2d2d;
+    padding: 20px 40px;
+    border-radius: 12px;
+    
+}
+
+/* Style the time textl  */
+#clock {
+    font-size: 4rem;
+    font-weight: bold;
+    color: #00ffcc;
+    letter-spacing: 2px;
+}
